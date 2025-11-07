@@ -1,0 +1,17 @@
+[server]
+host = "127.0.0.1"
+port = 8080
+
+[database]
+url = "postgresql://emr_user:password@localhost:5432/emr_db"
+max_connections = 50
+min_connections = 5
+acquire_timeout = 30
+
+[jwt]
+secret = "change-this-secret-key"
+access_token_expiry = 86400    # 24 hours
+refresh_token_expiry = 2592000 # 30 days
+
+[logging]
+level = "info"
